@@ -146,11 +146,27 @@ int main()
   
 Interview Questions
 
-1.Piece of code with static variable and whether the function is thread safe
-2.Simple program on string
-3.Big and little endian
-4.negative of a number
-5.Client & server communication using sockets
-6.structure padding
-7.Piece of code and find the errors. One was pass by reference, and the other was simple on range check.
-8.Questions on resume and previous project work 
+1.Piece of code with static variable and whether the function is thread safe  
+2.Simple program on string  
+3.Big and little endian  
+4.negative of a number  
+5.Client & server communication using sockets  
+6.structure padding  
+7.Piece of code and find the errors. One was pass by reference, and the other was simple on range check.  
+8.Questions on resume and previous project work   
+  
+It started with C questions:  
+-storage classes in C  
+-Dynamic memory allocation  
+-Binary tree and its time complexity  
+-different sorting methods, and asked to explain quick sort, time complexities  
+-what is linked list, what is its time complexity  
+-asked to write atoi function code using screen share  
+  
+Operating Systems:  
+-what is a thread  
+-context switching  
+-inter process communication  
+-preemptive and non preemptive process  
+and other things which I had never heard before and don't even remember.    
+  
