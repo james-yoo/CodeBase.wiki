@@ -1,6 +1,26 @@
-Welcome to the CodeBase wiki!
+Welcome to the CodeBase wiki!  
 Code suite for sample algorithms
+  
+# swap
+```
+#include<iostream>
 
+void swap(int &a, int &b)
+{
+  int temp = a;
+  a = b;
+  b = temp;
+}
+
+int main()
+{
+  int a = 10, b = 20;
+  swap(a, b);
+  printf("a : %d, b : %d", a, b);
+  return 0;
+}
+```
+  
 # binary search
 ```
 #include <stdio.h>
